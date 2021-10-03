@@ -2,6 +2,11 @@
 
 Version 1.0, "V1" incorporates basic functions of the Arduino modules used to manifest the robot.
 
+Modules Used:
+ - HW-95 DC & PWM Motor Driver Board
+ - HC-SR04 (Ultrasonic Sensors)
+ - HW-125 Micro SD TCard Module
+ - Servo in progress...
 
 ### 1.1
 
