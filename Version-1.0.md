@@ -21,7 +21,7 @@ V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. How
 V1.3 adds an SD card to v1.3 for the intended use of logging actions taken by the logic code. The SD card is also intended to be used in later versions for diagnostics.
 
 **Circuit Diagram**
-[[/images/1.2.png]]
+[[images/1.2.png]]
 
 
 ### 1.4
