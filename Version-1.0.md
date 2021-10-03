@@ -13,7 +13,7 @@ Using the measurements made by the ultrasonic distance sensors, v1.1 uses basic 
 V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. However, this sketch does not change the speed motors as the conjunction of digital and analog write functions was sufficient to make a PoC for later versions.
 
 **Circuit Diagram**
-![v1.2](=)
+![v1.2](https://github.com/msmcs-robotics/robot1/blob/main/images/1.2.png)
 
 
 ### 1.3
