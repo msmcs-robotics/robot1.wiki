@@ -2,22 +2,27 @@
 
 Version 1.0, "V1" incorporates basic functions of the Arduino modules used to manifest the robot.
 
+
 ### 1.1
 
 Using the measurements made by the ultrasonic distance sensors, v1.1 uses basic logic to dictate the voltages written to the motors. Trial and error will be required to find what voltages make a motor move a certain way, but other than that, this is a straightforward sketch.
+
 
 ### 1.2
 
 V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. However, this sketch does not change the speed motors as the conjunction of digital and analog write functions was sufficient to make a PoC for later versions.
 
 **Circuit Diagram**
-![v1.2 diagram](/imgs/circuits/1.2.png)
+[[/imgs/circuits/1.2.png]]
+
 
 ### 1.3
 
 V1.3 adds an SD card to v1.3 for the intended use of logging actions taken by the logic code. The SD card is also intended to be used in later versions for diagnostics.
 
-![v1.3 diagram](/imgs/circuits/1.3.png)
+**Circuit Diagram**
+[[/imgs/circuits/1.3.png]]
+
 
 ### 1.4
 
