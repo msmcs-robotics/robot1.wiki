@@ -13,7 +13,7 @@ Using the measurements made by the ultrasonic distance sensors, v1.1 uses basic 
 V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. However, this sketch does not change the speed motors as the conjunction of digital and analog write functions was sufficient to make a PoC for later versions.
 
 **Circuit Diagram**
-[[imgs/circuits/1.2.png]]
+![v1.2](/images/1.2.png)
 
 
 ### 1.3
@@ -21,7 +21,7 @@ V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. How
 V1.3 adds an SD card to v1.3 for the intended use of logging actions taken by the logic code. The SD card is also intended to be used in later versions for diagnostics.
 
 **Circuit Diagram**
-[[imgs/circuits/1.3.png]]
+![v1.2](/images/1.3.png)
 
 
 ### 1.4
