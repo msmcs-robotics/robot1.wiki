@@ -10,7 +10,7 @@ Version 1.0, "V1" incorporates basic functions of the Arduino modules used to ma
 
 ### 1.1
 
-Using the measurements made by the ultrasonic distance sensors, v1.1 uses basic logic to dictate the voltages written to the motors. Trial and error will be required to find what voltages make a motor move a certain way, but other than that, this is a straightforward sketch.
+Using the measurements made by the ultrasonic distance sensors, v1.1 uses basic logic to dictate the voltages written to the motors. Trial and error will be required to find what voltages in which direction of flow make a motor move a certain way, but other than that, this is a straightforward sketch.
 
 
 ### 1.2
