@@ -23,7 +23,7 @@ V1.2 builds upon v1.1 by intorducing PWM control to the speed of the motors. How
 
 ### 1.3
 
-V1.3 adds an SD card to v1.3 for the intended use of logging actions taken by the logic code. The SD card is also intended to be used in later versions for diagnostics.
+V1.3 adds an SD card to v1.3 for the intended use of logging actions taken by the logic code. The SD card is also intended to be used in later versions for diagnostics. *(Edit) The SD card proved to be more cumbersome than useful as it took up a lot of digital pins, and this project's predecessor would be based on a raspberry pi. Thus, the SD card became unessential in this case.*
 
 **Circuit Diagram**
 ![v1.3](https://github.com/msmcs-robotics/robot1/blob/main/images/1.3.png)
